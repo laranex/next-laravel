@@ -2,7 +2,7 @@
 
 All notable changes to `next-laravel` will be documented in this file.
 
-## v4.0.0 - Unreleased
+## v4.0.0 - 2026-12-23
 
 Versions 2.x and 3.x were never released; this release follows v1.1.0 directly so that every Laranex package shares the v4 line.
 
